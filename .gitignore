@@ -1,0 +1,26 @@
+# Data files (contain patient data - LGPD)
+data/
+*.db
+
+# Environment
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Browser profile (contains session cookies)
+browser_profile/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+.claude/worktrees/
+*.env
+!.env.example
+*.premailer.bak
+*.bak
+logs/
+*.sqlite*
